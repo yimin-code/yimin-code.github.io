@@ -1,7 +1,26 @@
 ---
 title: "Yimin Wang"
+image: dino.jpg
+about:
+  template: trestles
+  image-shape: rounded
+  image-width: 15em
+  links:
+    - icon: github
+      text: GitHub
+      href: https://github.com/yimin-code
 ---
 
-This is a Quarto website.
+## Welcome
 
-To learn more about Quarto websites visit <https://quarto.org/docs/websites>.
+Hi! I am a graduate student in **Genome Science and Technology (GSAT)** at the University of British Columbia (UBC). My work bridges wet-lab molecular biology and computational genomics, focusing on epigenetics, single-cell analysis, and statistical modeling in R.
+
+## Research Interests
+
+* **Epigenomics & Development:** Investigating DNA methylation dynamics and cell-fate transitions.
+* **Computational Biology:** Reproducible bioinformatics pipelines in R.
+
+::: {.callout-note}
+## About the Avatar
+Yes, my profile picture is the largest T-rex exhibit in Canada — a nod to evolutionary biology and my appreciation for ancient lives.
+:::

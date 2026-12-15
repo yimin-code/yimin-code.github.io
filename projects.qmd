@@ -1,0 +1,12 @@
+---
+title: "Selected Projects"
+listing:
+  contents: projects
+  sort: "date desc"
+  type: default
+  categories: true
+---
+
+## Overview
+
+Below is a collection of recent bioinformatics, data science, and molecular biology projects. Click on any entry to view details.

@@ -1,22 +1,27 @@
 project:
-  output-dir: docs
   type: website
+  output-dir: docs
 
 website:
   title: "Yimin Wang"
+  favicon: favicon.png
   navbar:
     left:
       - href: index.qmd
         text: Home
-      - about.qmd
+      - href: projects.qmd
+        text: Projects
+      - text: More
+        menu:
+          - href: about.qmd
+            text: About & Skills
+          - text: GitHub
+            href: https://github.com/yimin-code
 
 format:
   html:
-    theme:
-      - cosmo
-      - brand
+    theme: flatly
     css: styles.css
     toc: true
-
 
 

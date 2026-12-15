@@ -1,16 +1,100 @@
 [
   {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About & Technical Skills",
+    "section": "",
+    "text": "I completed my BSc in Biotechnology before my MSc in Genome Science and Technology, both at UBC. Outside the lab and terminal, I play the clarinet family, enjoy river shore fishing across British Columbia, and run tabletop role-playing games such as CoC. I love FromSoftware games such as Elden Ring. I’ve been happily married since 21."
+  },
+  {
+    "objectID": "about.html#background",
+    "href": "about.html#background",
+    "title": "About & Technical Skills",
+    "section": "",
+    "text": "I completed my BSc in Biotechnology before my MSc in Genome Science and Technology, both at UBC. Outside the lab and terminal, I play the clarinet family, enjoy river shore fishing across British Columbia, and run tabletop role-playing games such as CoC. I love FromSoftware games such as Elden Ring. I’ve been happily married since 21."
+  },
+  {
+    "objectID": "about.html#technical-toolkit",
+    "href": "about.html#technical-toolkit",
+    "title": "About & Technical Skills",
+    "section": "Technical Toolkit",
+    "text": "Technical Toolkit\n\n\n\n\n\n\n\n\nDomain\nTools & Methods\nApplication\n\n\n\n\nGenomics & Epigenetics\nIllumina EPIC arrays, STAR, Biostrings\nDNA methylation QC, sequence alignment, motif analysis\n\n\nMolecular Biology\nGolden Gate/Gibson cloning, PCR, mammalian cell culture\n\n\n\nProgramming\nR (tidyverse, ggplot2)\n\n\n\nReproducibility\nGit, GitHub, Quarto, R Markdown\nVersion control\n\n\n\n\n\n\n\n\n\nTipReproducible Workflows\n\n\n\nAll analysis reports and web applications on this site are built using Quarto and version-controlled via Git."
+  },
+  {
+    "objectID": "projects.html",
+    "href": "projects.html",
+    "title": "Selected Projects",
+    "section": "",
+    "text": "Below is a collection of recent bioinformatics, data science, and molecular biology projects. Click on any entry to view details."
+  },
+  {
+    "objectID": "projects.html#overview",
+    "href": "projects.html#overview",
+    "title": "Selected Projects",
+    "section": "",
+    "text": "Below is a collection of recent bioinformatics, data science, and molecular biology projects. Click on any entry to view details."
+  },
+  {
+    "objectID": "projects/palmer-penguins-app.html",
+    "href": "projects/palmer-penguins-app.html",
+    "title": "Interactive Palmer Penguins Explorer",
+    "section": "",
+    "text": "An interactive R Shiny web application designed for exploring morphological measurements across penguin species in the Palmer Archipelago."
+  },
+  {
+    "objectID": "projects/palmer-penguins-app.html#project-summary",
+    "href": "projects/palmer-penguins-app.html#project-summary",
+    "title": "Interactive Palmer Penguins Explorer",
+    "section": "",
+    "text": "An interactive R Shiny web application designed for exploring morphological measurements across penguin species in the Palmer Archipelago."
+  },
+  {
+    "objectID": "projects/palmer-penguins-app.html#features",
+    "href": "projects/palmer-penguins-app.html#features",
+    "title": "Interactive Palmer Penguins Explorer",
+    "section": "Features",
+    "text": "Features\n\nDynamic Filtering: Filter observations in real time by body mass, species, and island.\nReactive Visualizations: Automatically updates distribution histograms, summary counts, and data tables upon user input."
+  },
+  {
+    "objectID": "projects/epigenetic-qc.html",
+    "href": "projects/epigenetic-qc.html",
+    "title": "Placental DNA Methylation QC Pipeline",
+    "section": "",
+    "text": "This project establishes a reproducible quality-control workflow in R for Illumina EPIC DNA methylation arrays derived from human placental tissue."
+  },
+  {
+    "objectID": "projects/epigenetic-qc.html#project-summary",
+    "href": "projects/epigenetic-qc.html#project-summary",
+    "title": "Placental DNA Methylation QC Pipeline",
+    "section": "",
+    "text": "This project establishes a reproducible quality-control workflow in R for Illumina EPIC DNA methylation arrays derived from human placental tissue."
+  },
+  {
+    "objectID": "projects/epigenetic-qc.html#key-steps",
+    "href": "projects/epigenetic-qc.html#key-steps",
+    "title": "Placental DNA Methylation QC Pipeline",
+    "section": "Key Steps",
+    "text": "Key Steps\n\nSample & Probe Filtering: Removed low-intensity probes, sex-chromosome probes, and cross-reactive probes using ewastools and wateRmelon.\nCell-Type Deconvolution: Estimated placental cellular composition using reference-based epigenetic clocks and planet.\nDimensionality Reduction: Applied Principal Component Analysis (PCA) to identify batch effects and biological covariates."
+  },
+  {
     "objectID": "index.html",
     "href": "index.html",
     "title": "Yimin Wang",
     "section": "",
-    "text": "This is a Quarto website.\nTo learn more about Quarto websites visit https://quarto.org/docs/websites."
+    "text": "Hi! I am a graduate student in Genome Science and Technology (GSAT) at the University of British Columbia (UBC). My work bridges wet-lab molecular biology and computational genomics, focusing on epigenetics, single-cell analysis, and statistical modeling in R."
   },
   {
-    "objectID": "about.html",
-    "href": "about.html",
-    "title": "About",
+    "objectID": "index.html#welcome",
+    "href": "index.html#welcome",
+    "title": "Yimin Wang",
     "section": "",
-    "text": "About this site"
+    "text": "Hi! I am a graduate student in Genome Science and Technology (GSAT) at the University of British Columbia (UBC). My work bridges wet-lab molecular biology and computational genomics, focusing on epigenetics, single-cell analysis, and statistical modeling in R."
+  },
+  {
+    "objectID": "index.html#research-interests",
+    "href": "index.html#research-interests",
+    "title": "Yimin Wang",
+    "section": "Research Interests",
+    "text": "Research Interests\n\nEpigenomics & Development: Investigating DNA methylation dynamics and cell-fate transitions.\nComputational Biology: Reproducible bioinformatics pipelines in R.\n\n\n\n\n\n\n\nNoteAbout the Avatar\n\n\n\nYes, my profile picture is the largest T-rex exhibit in Canada — a nod to evolutionary biology and my appreciation for ancient lives."
   }
 ]

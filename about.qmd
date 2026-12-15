@@ -1,5 +1,21 @@
 ---
-title: "About"
+title: "About & Technical Skills"
 ---
 
-About this site
+## Background
+
+I completed my BSc in Biotechnology before my MSc in Genome Science and Technology, both at UBC. Outside the lab and terminal, I play the clarinet family, enjoy river shore fishing across British Columbia, and run tabletop role-playing games such as CoC. I love FromSoftware games such as Elden Ring. I've been happily married since 21. 
+
+## Technical Toolkit
+
+| Domain | Tools & Methods | Application |
+| :--- | :--- | :--- |
+| **Genomics & Epigenetics** | Illumina EPIC arrays, `STAR`, `Biostrings` | DNA methylation QC, sequence alignment, motif analysis |
+| **Molecular Biology** | Golden Gate/Gibson cloning, PCR, mammalian cell culture |
+| **Programming** | R (`tidyverse`, `ggplot2`) |
+| **Reproducibility** | Git, GitHub, Quarto, R Markdown | Version control |
+
+::: {.callout-tip}
+## Reproducible Workflows
+All analysis reports and web applications on this site are built using Quarto and version-controlled via Git.
+:::

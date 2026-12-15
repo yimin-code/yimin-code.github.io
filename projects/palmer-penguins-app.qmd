@@ -1,0 +1,14 @@
+---
+title: "Interactive Palmer Penguins Explorer"
+date: "2026-11-25"
+categories: [R Shiny, Data Visualization]
+---
+
+## Project Summary
+
+An interactive R Shiny web application designed for exploring morphological measurements across penguin species in the Palmer Archipelago.
+
+## Features
+
+* **Dynamic Filtering:** Filter observations in real time by body mass, species, and island.
+* **Reactive Visualizations:** Automatically updates distribution histograms, summary counts, and data tables upon user input.

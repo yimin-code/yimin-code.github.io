@@ -1,0 +1,15 @@
+---
+title: "Placental DNA Methylation QC Pipeline"
+date: "2026-12-01"
+categories: [R, Epigenomics, Bioinformatics]
+---
+
+## Project Summary
+
+This project establishes a reproducible quality-control workflow in R for Illumina EPIC DNA methylation arrays derived from human placental tissue.
+
+## Key Steps
+
+1. **Sample & Probe Filtering:** Removed low-intensity probes, sex-chromosome probes, and cross-reactive probes using `ewastools` and `wateRmelon`.
+2. **Cell-Type Deconvolution:** Estimated placental cellular composition using reference-based epigenetic clocks and `planet`.
+3. **Dimensionality Reduction:** Applied Principal Component Analysis (PCA) to identify batch effects and biological covariates.
